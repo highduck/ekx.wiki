@@ -1,8 +1,8 @@
 # Install
 
-- install "Visual Studio Code"
-- install "C/C++" extension
-- install "CMake Tools" extension
+- install **Visual Studio Code**
+- install **C/C++** extension
+- install **CMake Tools** extension
 
 # Project
 
