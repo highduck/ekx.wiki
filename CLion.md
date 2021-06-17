@@ -1,0 +1,2 @@
+- run `yarn install` to install dependencies and generate `npm.cmake` file
+- open repo folder or load root `CMakeLists.txt` in CLion IDE
