@@ -1,6 +1,4 @@
-# Visual Studio Code
-
-## Install
+# Install
 
 - install vscode
 - install c/c++ extension
