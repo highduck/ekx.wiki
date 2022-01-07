@@ -1,6 +1,8 @@
-Web target requires you to install Emscripten SDK
+`ekx` cli requires Emscripten SDK to build Web Target.
+By default `ekx` cli try search Emscripten SDK in path `~/dev/emsdk`, but you could override that with system environment variable `EMSDK`.
+In case if you don't have Emscripten SDK installed there is instruction:
 
-```
+```bash
 # Go to your HOME `dev` folder
 cd ~/dev
 
